@@ -1,0 +1,28 @@
+protocol,udp_loss_rate,message_count,payload_size_bytes,trial,sent_messages,acknowledged_messages,transmission_time_seconds,average_delay_ms,throughput_mbps,packet_loss_percent,reliability_percent,notes
+TCP,0.0,100,1024,1,100,100,0.01366,0.092532,59.971595,0.0,100.0,
+TCP,0.0,100,1024,2,100,100,0.011097,0.104441,73.823749,0.0,100.0,
+TCP,0.0,100,1024,3,100,100,0.01062,0.099517,77.137477,0.0,100.0,
+UDP,0.0,100,1024,1,100,100,0.004939,0.047033,165.876969,0.0,100.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.0,100,1024,2,100,100,0.005272,0.050317,155.389897,0.0,100.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.0,100,1024,3,100,100,0.005014,0.047965,163.382529,0.0,100.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.02,100,1024,1,100,98,0.059691,0.053355,13.449577,2.0,98.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.02,100,1024,2,100,99,0.031783,0.046719,25.517439,1.0,99.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.02,100,1024,3,100,98,0.05978,0.051165,13.429508,2.0,98.0,UDP loss rate is simulated at the application server when non-zero.
+TCP,0.0,1000,1024,1,1000,1000,0.089156,0.086071,91.883992,0.0,100.0,
+TCP,0.0,1000,1024,2,1000,1000,0.089038,0.086006,92.00566,0.0,100.0,
+TCP,0.0,1000,1024,3,1000,1000,0.090529,0.087418,90.49004,0.0,100.0,
+UDP,0.0,1000,1024,1,1000,1000,0.045967,0.044397,178.214806,0.0,100.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.0,1000,1024,2,1000,1000,0.048307,0.046626,169.583452,0.0,100.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.0,1000,1024,3,1000,1000,0.044869,0.043351,182.574316,0.0,100.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.02,1000,1024,1,1000,983,0.533128,0.048756,15.104692,1.7,98.3,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.02,1000,1024,2,1000,983,0.523605,0.050664,15.379422,1.7,98.3,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.02,1000,1024,3,1000,982,0.561246,0.050858,14.333363,1.8,98.2,UDP loss rate is simulated at the application server when non-zero.
+TCP,0.0,10000,1024,1,10000,10000,0.80802,0.078076,101.383604,0.0,100.0,
+TCP,0.0,10000,1024,2,10000,10000,0.84192,0.081227,97.301453,0.0,100.0,
+TCP,0.0,10000,1024,3,10000,10000,1.090675,0.105342,75.109437,0.0,100.0,
+UDP,0.0,10000,1024,1,10000,10000,0.586818,0.056436,139.600329,0.0,100.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.0,10000,1024,2,10000,10000,0.591309,0.0569,138.539969,0.0,100.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.0,10000,1024,3,10000,10000,0.593292,0.057097,138.077058,0.0,100.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.02,10000,1024,1,10000,9806,6.118731,0.061888,13.128663,1.94,98.06,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.02,10000,1024,2,10000,9800,6.295672,0.055621,12.751871,2.0,98.0,UDP loss rate is simulated at the application server when non-zero.
+UDP,0.02,10000,1024,3,10000,9787,6.685478,0.055517,11.992426,2.13,97.87,UDP loss rate is simulated at the application server when non-zero.

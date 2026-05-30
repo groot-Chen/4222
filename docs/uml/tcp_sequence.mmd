@@ -1,0 +1,9 @@
+sequenceDiagram
+  participant Client as TCPClient
+  participant Server as TCPServer
+  Client->>Server: Connect
+  loop For each message
+    Client->>Server: Length-prefixed message(seq, timestamp, payload)
+    Server->>Client: Length-prefixed ACK(seq)
+  end
+  Client->>Client: Calculate RTT, throughput, reliability

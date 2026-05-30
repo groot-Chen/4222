@@ -1,0 +1,14 @@
+flowchart LR
+  User(["Student / Experimenter"])
+  TCP["Run TCP experiment"]
+  UDP["Run UDP experiment"]
+  Metrics["Collect metrics"]
+  Charts["Generate charts"]
+  Report["Generate final report"]
+  User --> TCP
+  User --> UDP
+  TCP --> Metrics
+  UDP --> Metrics
+  Metrics --> Charts
+  Charts --> Report
+  Metrics --> Report

@@ -1,0 +1,12 @@
+sequenceDiagram
+  participant Client as UDPClient
+  participant Server as UDPServer
+  loop For each message
+    Client->>Server: Datagram(seq, timestamp, payload)
+    alt ACK sent
+      Server->>Client: ACK(seq)
+    else Simulated loss or timeout
+      Client->>Client: Count message as unacknowledged
+    end
+  end
+  Client->>Client: Calculate packet loss and reliability

@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyo
+~$*.docx
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+*.egg-info/
+*.log
+
+# Generated editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+tools/
+upload_to_github/
+
+# Keep project outputs, but ignore transient render folders.
+report/rendered_pages/
+.render_*/
+*.tmp

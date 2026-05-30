@@ -1,0 +1,14 @@
+$ python scripts/run_experiments.py --message-counts 100 1000 10000 --trials 3
+Raw results saved to C:\4222project-main\4222project-main\results\raw_results.csv
+Summary results saved to C:\4222project-main\4222project-main\results\summary_results.csv
+
+$ python scripts/generate_charts.py
+Generated results/charts/tcp_udp_transmission_time.png
+Generated results/charts/tcp_udp_throughput.png
+
+Sample summary row:
+Protocol: TCP
+Messages: 100
+Average delay: 0.0988 ms
+Throughput: 70.311 Mbps
+Reliability: 100.00%

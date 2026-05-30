@@ -1,0 +1,29 @@
+classDiagram
+  class MetricsCollector {
+    +mark_sent()
+    +mark_acknowledged(delay_ms)
+    +finish(seconds) MetricsResult
+  }
+  class MetricsResult {
+    +protocol
+    +message_count
+    +throughput_mbps
+    +packet_loss_percent
+    +reliability_percent
+  }
+  class ExperimentRunner {
+    +run_all()
+    +run_tcp_trial()
+    +run_udp_trial()
+  }
+  class TCPClient { +run() MetricsResult }
+  class TCPServer { +serve() }
+  class UDPClient { +run() MetricsResult }
+  class UDPServer { +serve() }
+  ExperimentRunner --> TCPClient
+  ExperimentRunner --> TCPServer
+  ExperimentRunner --> UDPClient
+  ExperimentRunner --> UDPServer
+  TCPClient --> MetricsCollector
+  UDPClient --> MetricsCollector
+  MetricsCollector --> MetricsResult
